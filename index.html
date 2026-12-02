@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Guilherme.Dev | Portfólio</title>
+
+    <meta name="description" content="Portfólio de Guilherme, desenvolvedor web em formação, estudante de Tecnologia em Sistemas para Internet, com projetos e habilidades em programação e suporte técnico.">
+
+    <meta name="keywords" content="Guilherme Dev, Desenvolvedor Web, Full Stack, HTML, CSS, JavaScript, Python, Teresina/PI">
+
+    <meta name="author" content="Guilherme">
+
+    <meta name="robots" content="index, follow">
+    
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="#inicio" class="logo">
+            Guilherme.Dev
+        </a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+            <i data-lucide="menu"></i>
+
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- APRESENTAÇÃO INICIAL -->
+
+<section id="inicio" class="hero">
+    <!-- COMPUTADORES FLUTUANTES -->
+
+<div class="tech-background" aria-hidden="true">
+
+    <i data-lucide="monitor"></i>
+    <i data-lucide="laptop"></i>
+    <i data-lucide="monitor"></i>
+    <i data-lucide="laptop"></i>
+    <i data-lucide="monitor"></i>
+    <i data-lucide="laptop"></i>
+    <i data-lucide="monitor"></i>
+    <i data-lucide="laptop"></i>
+    <i data-lucide="monitor"></i>
+    <i data-lucide="laptop"></i>
+
+</div>
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <span class="apresentacao">
+                ● Bem-vindo ao meu portfólio
+            </span>
+
+            <h1>
+                Olá, eu sou
+                <span>Guilherme.</span>
+            </h1>
+
+            <h2>Desenvolvedor Web em formação</h2>
+
+            <p>
+                Transformando ideias em soluções digitais.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projetos" class="btn">
+                    Ver projetos →
+                </a>
+
+                <a href="#contato" class="btn btn-outline">
+                    Contato
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-perfil">
+
+            <span class="codigo codigo-1">&lt;/&gt;</span>
+
+            <div class="foto-perfil">
+
+                <img src="img/foto.jpg.png"
+                        alt="Foto de perfil de Guilherme">
+
+            </div>
+
+            <span class="codigo codigo-2">{ }</span>
+
+            <span class="developer">
+                &lt; developer /&gt;
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJETOS -->
+
+<section id="projetos" class="projetos">
+
+    <h2 class="section-title">Meus projetos</h2>
+
+    <p class="section-description">
+        Conheça alguns dos projetos que desenvolvi
+        durante minha jornada na programação.
+    </p>
+
+    <div class="cards" id="lista-projetos"></div>
+
+</section>
+
+<!-- HABILIDADES E TECNOLOGIAS -->
+
+<section id="habilidades" class="habilidades">
+
+    <h2 class="section-title">
+        Habilidades e tecnologias
+    </h2>
+
+    <p class="section-description">
+        Tecnologias e ferramentas que fazem parte
+        da minha jornada na programação.
+    </p>
+
+    <!-- DESENVOLVIMENTO WEB -->
+
+    <div class="grupo-habilidades">
+
+        <h3>Desenvolvimento Web</h3>
+
+        <div class="skills">
+
+            <div class="skill">
+                <i data-lucide="file-code"></i>
+                <p>HTML5</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="palette"></i>
+                <p>CSS3</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="braces"></i>
+                <p>JavaScript</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TECNOLOGIAS EM APRENDIZADO -->
+
+    <div class="grupo-habilidades">
+
+        <h3>Tecnologias em aprendizado</h3>
+
+        <div class="skills">
+
+            <div class="skill">
+                <i data-lucide="hexagon"></i>
+                <p>Node.js</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="code-xml"></i>
+                <p>Python</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="zap"></i>
+                <p>FastAPI</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="database"></i>
+                <p>SQLite</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FERRAMENTAS -->
+
+    <div class="grupo-habilidades">
+
+        <h3>Ferramentas de desenvolvimento</h3>
+
+        <div class="skills">
+
+            <div class="skill">
+                <i data-lucide="github"></i>
+                <p>Git &amp; GitHub</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="code"></i>
+                <p>VS Code</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="triangle"></i>
+                <p>Vercel</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DESIGN E EDIÇÃO -->
+
+    <div class="grupo-habilidades">
+
+        <h3>Design e edição</h3>
+
+        <div class="skills">
+
+            <div class="skill">
+                <i data-lucide="pen-tool"></i>
+                <p>Canva</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="brush"></i>
+                <p>CorelDRAW</p>
+            </div>
+
+            <div class="skill">
+                <i data-lucide="film"></i>
+                <p>CapCut</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SUPORTE TÉCNICO E INFRAESTRUTURA -->
+
+<div class="grupo-habilidades">
+
+    <h3>Suporte técnico e infraestrutura</h3>
+
+    <div class="skills">
+
+        <div class="skill">
+            <i data-lucide="monitor"></i>
+            <p>AnyDesk</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="monitor-up"></i>
+            <p>TeamViewer</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="wrench"></i>
+            <p>Manutenção de computadores</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="settings"></i>
+            <p>Suporte técnico</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="cpu"></i>
+            <p>Hardware</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="laptop"></i>
+            <p>Acesso remoto</p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- CONTATOS -->
+
+<section id="contato" class="contato">
+
+    <h2 class="section-title">
+        Vamos conversar?
+    </h2>
+
+    <p class="section-description">
+        Estou aberto a oportunidades de estágio,
+        novos projetos e experiências profissionais
+        na área de tecnologia.
+    </p>
+
+<div class="contatos">
+
+    <a href="https://github.com/jeovajireh2025"
+       target="_blank" rel="noopener noreferrer">
+        <i data-lucide="github"></i>
+        GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/guilherme-silva-6b7b59212/"
+       target="_blank" rel="noopener noreferrer">
+        <i data-lucide="linkedin"></i>
+        LinkedIn
+    </a>
+
+    <a href="https://wa.me/5586994182621"
+       target="_blank" rel="noopener noreferrer">
+        <i data-lucide="message-circle"></i>
+        WhatsApp
+    </a>
+
+    <a href="mailto:guilhermecds29@gmail.com">
+        <i data-lucide="mail"></i>
+        E-mail
+    </a>
+
+</div>
+
+    </div>
+
+    <div class="curriculo">
+
+        <a href="documentos/curriculo.pdf"
+           class="btn"
+           download>
+
+            <i data-lucide="download"></i>
+            Baixar currículo
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer class="rodape">
+
+    <h3>Guilherme.Dev</h3>
+
+    <p>
+        Desenvolvido com dedicação e paixão pela tecnologia.
+    </p>
+
+    <div class="rodape-linha"></div>
+
+    <p class="copyright">
+        © 2026 Guilherme.Dev — Todos os direitos reservados.
+    </p>
+
+    <a href="#inicio" class="voltar-topo">
+        <i data-lucide="arrow-up"></i>
+        Voltar ao topo
+    </a>
+
+</footer>
+
+</body>
+
+</html>
